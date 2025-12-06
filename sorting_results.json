@@ -1,0 +1,522 @@
+{
+  "random": {
+    "100": {
+      "Introsort": {
+        "time": 6.3e-05,
+        "memory": 1638.4,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.000102,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 9e-06,
+        "memory": 819.2,
+        "success_rate": 100.0
+      }
+    },
+    "1000": {
+      "Introsort": {
+        "time": 0.0007,
+        "memory": 819.2,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.001413,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 7.5e-05,
+        "memory": 0.0,
+        "success_rate": 100.0
+      }
+    },
+    "5000": {
+      "Introsort": {
+        "time": 0.004534,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.007163,
+        "memory": 4915.2,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 0.000456,
+        "memory": 8192.0,
+        "success_rate": 100.0
+      }
+    },
+    "10000": {
+      "Introsort": {
+        "time": 0.009929,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.015001,
+        "memory": 8192.0,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 0.000917,
+        "memory": 9011.2,
+        "success_rate": 100.0
+      }
+    },
+    "50000": {
+      "Introsort": {
+        "time": 0.057553,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.093225,
+        "memory": 240844.8,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 0.005781,
+        "memory": 160563.2,
+        "success_rate": 100.0
+      }
+    },
+    "100000": {
+      "Introsort": {
+        "time": 0.119886,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.199828,
+        "memory": 739737.6,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 0.013903,
+        "memory": 400588.8,
+        "success_rate": 100.0
+      }
+    }
+  },
+  "sorted": {
+    "100": {
+      "Introsort": {
+        "time": 2.7e-05,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 2.2e-05,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 6e-06,
+        "memory": 0.0,
+        "success_rate": 100.0
+      }
+    },
+    "1000": {
+      "Introsort": {
+        "time": 0.000407,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.000412,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 7e-06,
+        "memory": 0.0,
+        "success_rate": 100.0
+      }
+    },
+    "5000": {
+      "Introsort": {
+        "time": 0.002969,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.003232,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 3.4e-05,
+        "memory": 8192.0,
+        "success_rate": 100.0
+      }
+    },
+    "10000": {
+      "Introsort": {
+        "time": 0.006419,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.007341,
+        "memory": 8192.0,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 6.3e-05,
+        "memory": 8192.0,
+        "success_rate": 100.0
+      }
+    },
+    "50000": {
+      "Introsort": {
+        "time": 0.035909,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.04224,
+        "memory": 90112.0,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 0.0003,
+        "memory": 0.0,
+        "success_rate": 100.0
+      }
+    },
+    "100000": {
+      "Introsort": {
+        "time": 0.077958,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.096417,
+        "memory": 830668.8,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 0.001448,
+        "memory": 638976.0,
+        "success_rate": 100.0
+      }
+    }
+  },
+  "reverse_sorted": {
+    "100": {
+      "Introsort": {
+        "time": 5.9e-05,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.000116,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 5e-06,
+        "memory": 0.0,
+        "success_rate": 100.0
+      }
+    },
+    "1000": {
+      "Introsort": {
+        "time": 0.001141,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.002154,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 1e-05,
+        "memory": 1638.4,
+        "success_rate": 100.0
+      }
+    },
+    "5000": {
+      "Introsort": {
+        "time": 0.007613,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.009174,
+        "memory": 4096.0,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 3.9e-05,
+        "memory": 8192.0,
+        "success_rate": 100.0
+      }
+    },
+    "10000": {
+      "Introsort": {
+        "time": 0.016244,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.018045,
+        "memory": 8192.0,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 7.2e-05,
+        "memory": 8192.0,
+        "success_rate": 100.0
+      }
+    },
+    "50000": {
+      "Introsort": {
+        "time": 0.099333,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.116179,
+        "memory": 90931.2,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 0.000349,
+        "memory": 0.0,
+        "success_rate": 100.0
+      }
+    },
+    "100000": {
+      "Introsort": {
+        "time": 0.212719,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.242231,
+        "memory": 848691.2,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 0.001601,
+        "memory": 314572.8,
+        "success_rate": 100.0
+      }
+    }
+  },
+  "partially_sorted": {
+    "100": {
+      "Introsort": {
+        "time": 3.6e-05,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 3.3e-05,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 7e-06,
+        "memory": 0.0,
+        "success_rate": 100.0
+      }
+    },
+    "1000": {
+      "Introsort": {
+        "time": 0.000716,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.000648,
+        "memory": 819.2,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 3.3e-05,
+        "memory": 819.2,
+        "success_rate": 100.0
+      }
+    },
+    "5000": {
+      "Introsort": {
+        "time": 0.004524,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.004381,
+        "memory": 4096.0,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 0.000161,
+        "memory": 8192.0,
+        "success_rate": 100.0
+      }
+    },
+    "10000": {
+      "Introsort": {
+        "time": 0.013,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.009239,
+        "memory": 8192.0,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 0.00032,
+        "memory": 23756.8,
+        "success_rate": 100.0
+      }
+    },
+    "50000": {
+      "Introsort": {
+        "time": 0.07011,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.056205,
+        "memory": 404684.8,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 0.001822,
+        "memory": 197427.2,
+        "success_rate": 100.0
+      }
+    },
+    "100000": {
+      "Introsort": {
+        "time": 0.14405,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.123683,
+        "memory": 848691.2,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 0.004902,
+        "memory": 358809.6,
+        "success_rate": 100.0
+      }
+    }
+  },
+  "many_duplicates": {
+    "100": {
+      "Introsort": {
+        "time": 4.1e-05,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 7.4e-05,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 7e-06,
+        "memory": 0.0,
+        "success_rate": 100.0
+      }
+    },
+    "1000": {
+      "Introsort": {
+        "time": 0.00155,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.001279,
+        "memory": 819.2,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 5.9e-05,
+        "memory": 819.2,
+        "success_rate": 100.0
+      }
+    },
+    "5000": {
+      "Introsort": {
+        "time": 0.010112,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.006472,
+        "memory": 4096.0,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 0.000276,
+        "memory": 9011.2,
+        "success_rate": 100.0
+      }
+    },
+    "10000": {
+      "Introsort": {
+        "time": 0.022198,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.014251,
+        "memory": 8192.0,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 0.000564,
+        "memory": 24576.0,
+        "success_rate": 100.0
+      }
+    },
+    "50000": {
+      "Introsort": {
+        "time": 0.125422,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.084983,
+        "memory": 93388.8,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 0.002788,
+        "memory": 36864.0,
+        "success_rate": 100.0
+      }
+    },
+    "100000": {
+      "Introsort": {
+        "time": 0.266397,
+        "memory": 0.0,
+        "success_rate": 100.0
+      },
+      "Timsort": {
+        "time": 0.178717,
+        "memory": 948633.6,
+        "success_rate": 100.0
+      },
+      "Built-in sorted": {
+        "time": 0.005959,
+        "memory": 584089.6,
+        "success_rate": 100.0
+      }
+    }
+  }
+}
